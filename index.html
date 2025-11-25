@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>maruのポートフォリオ</title>
+    <style>
+        /* シンプルで見やすいデザイン */
+        body {
+            font-family: sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        h1 { margin: 0; font-size: 2rem; }
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        h2 {
+            border-bottom: 2px solid #f0db4f; /* JSのような黄色 */
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        .js-badge {
+            background-color: #f0db4f;
+            color: black;
+            padding: 5px 10px;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>maru</h1>
+        <p>現在プログラム学習中のmaruと申します。<br>よろしくお願いします</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>興味がある技術</h2>
+            <p>
+                <span class="js-badge">JavaScript</span>
+            </p>
+        </section>
+
+        <section>
+            <h2>趣味</h2>
+            <p><strong>映画鑑賞</strong></p>
+            <p>特に好きな映画は「セッション」という映画です。</p>
+            
+            <ul id="movie-memo"></ul>
+        </section>
+    </main>
+
+    <script>
+        // JavaScriptが動作していることを示すプログラム
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log("ポートフォリオ読み込み完了");
+            
+            // シンプルな動的リスト生成
+            const genres = ["ドラム", "ジャズ", "音楽映画"];
+            const list = document.getElementById('movie-memo');
+            
+            genres.forEach(text => {
+                const li = document.createElement('li');
+                li.textContent = text + "（JSで生成）";
+                li.style.color = "#666";
+                li.style.fontSize = "0.9em";
+                list.appendChild(li);
+            });
+        });
+    </script>
+
+</body>
+</html>
